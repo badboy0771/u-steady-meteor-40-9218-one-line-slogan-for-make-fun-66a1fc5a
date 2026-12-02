@@ -1,0 +1,12 @@
+# Bundle/submit working files — not part of the entry source.
+muse-usage.jsonl
+prompt.txt
+coordinator-system-prompt.txt
+bundle.tar.gz
+bundle.log
+check.log
+submit.json
+submit.err
+submit.log
+verify-submission.json
+SUBMIT.md
